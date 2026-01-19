@@ -1,0 +1,106 @@
+@import url("https://fonts.googleapis.com/css?family=Muli:200,200i,300,300i,400,400i,600,600i,700,700i,800,800i,900,900i&subset=latin-ext,vietnamese");
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    width: 300px;
+    display: block;
+    overflow-x: hidden;
+    background-color: rgb(16, 29, 40);
+    font-family: "Muli", sans-serif;
+}
+
+/* Styling for the main container of the popup content */
+.container {
+    text-align: center;
+    padding: 20px;
+}
+
+/* Styling for the heading (h1) */
+h1 {
+    color: rgb(52, 133, 168);
+    font-size: 30px;
+    font-weight: 900;
+    margin-bottom: 20px;
+}
+
+/* Styling for the color picker sections */
+.color-picker {
+    margin-bottom: 10px;
+}
+
+/* Styling for labels */
+label {
+    color: rgb(158, 168, 179);
+    font-size: 16px;
+    font-weight: 700;
+    margin-right: 10px;
+}
+
+/* Styling for the two color pickers */
+#textColorPicker, #bgColorPicker {
+    cursor: pointer;
+}
+
+/* Styling for the Change Color button */
+#changeColor {
+    width: 150px;
+    height: 40px;
+    background: transparent;
+    border: 2.5px solid rgb(158, 168, 179);
+    outline: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+    color: rgb(158, 168, 179);
+    font-weight: 700;
+    margin-top: 4px;
+}
+
+/* Styling for the buttons */
+.buttons {
+    display: flex;
+    justify-content: center;
+}
+
+/* Styling for icons */
+img {
+    height: 40px;
+    width: 40px;
+    cursor: pointer;
+    margin-top: 10px;
+    margin-left: 5px;
+    margin-right: 5px;
+    transition: transform 0.2s ease-in-out;
+}
+
+/* Extra styling for the speak and stop buttons */
+#speakButton, #stopButton {
+    width: 38px;
+}
+
+/* Extra styling for the highlighter */
+#highlightText {
+    height: 32px;
+    width: 32px;
+    margin-top: 15px;
+}
+
+/* Hover effect for icons */
+img:hover {
+    transform: scale(1.1);
+}
+
+/* Styling for font size controls */
+.font-size-controls {
+    margin: 13px;
+}
+
+#fontSizeSlider {
+    margin-top: 8px;
+    cursor: pointer;
+}
